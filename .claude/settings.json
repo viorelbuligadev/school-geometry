@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\vbuli\\\\workspace\\\\schoolgeometry\\\\src\\\\components\\\\lines\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\vbuli\\\\workspace\\\\schoolgeometry\\\\src\\\\components\\\\angles\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\vbuli\\\\workspace\\\\schoolgeometry\\\\src\\\\components\\\\shapes\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\vbuli\\\\workspace\\\\schoolgeometry\\\\src\\\\components\\\\symmetry\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\vbuli\\\\workspace\\\\schoolgeometry\\\\src\\\\styles\")",
+      "PowerShell(Start-Process \"http://localhost:5173\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\Users\\\\vbuli\\\\workspace\\\\schoolgeometry\\\\src\\\\components\\\\bodies\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\vbuli\\workspace\\schoolgeometry\\src\\assets"
+    ]
+  }
+}
